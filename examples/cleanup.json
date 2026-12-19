@@ -1,0 +1,27 @@
+{
+  "exclude": [
+    "*/thumbnails/*",
+    "*/cache/*",
+    "*.tmp",
+    "*.part",
+    "*.crdownload",
+    "*/.stfolder/*"
+  ],
+  "skip_dirs": [
+    "$RECYCLE.BIN",
+    "System Volume Information",
+    "@eaDir",
+    "#recycle",
+    ".Trash",
+    ".Trashes",
+    "lost+found"
+  ],
+  "min_size": "512k",
+  "structure": "{kind}/{year}",
+  "organize": true,
+  "mode": "quarantine",
+  "scripts": "auto",
+  "ffprobe": "auto",
+  "include_review": false,
+  "jobs": 4
+}
